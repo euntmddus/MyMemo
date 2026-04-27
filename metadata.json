@@ -1,0 +1,6 @@
+{
+  "name": "MyMemo",
+  "description": "A simple 1-person memo app with tag filtering and search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
